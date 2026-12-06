@@ -1,69 +1,8 @@
 {
-  "updated_at": "2026-12-06T00:41:43.842Z",
+  "updated_at": "2026-12-06T11:15:03.239Z",
   "clusters": [
     {
-      "id": "cluster_20",
-      "coverage": 5,
-      "updated_at": "Sat, 05 Dec 2026 20:22:40 +0000",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "neutral_headline": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "bullet_summary": [
-        "Reported by TechCrunch, The Verge, Engadget and others"
-      ],
-      "items": [
-        {
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-          "published_at": "Sat, 05 Dec 2026 20:22:40 +0000",
-          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "standfirst": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-          "content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-          "feed_position": 0
-        },
-        {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "published_at": "2026-12-05T14:49:32-05:00",
-          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-          "standfirst": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
-          "content": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards. Their joint statement begins: In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknes … Read the full story at The Verge.",
-          "feed_position": 3
-        },
-        {
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
-          "published_at": "Sat, 05 Dec 2026 19:44:38 +0000",
-          "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
-          "standfirst": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
-          "content": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
-          "feed_position": 17,
-          "image_url": "https://www.engadget.com/img/gallery/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/l-intro-1796499255.jpg"
-        },
-        {
-          "source": "Guardian Tech",
-          "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-          "published_at": "Sat, 05 Dec 2026 19:15:21 GMT",
-          "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-          "standfirst": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secureAnthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet.The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...",
-          "content": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secureAnthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet.The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...",
-          "feed_position": 7
-        },
-        {
-          "source": "TechMeme",
-          "url": "https://www.techmeme.com/261205/p12#a261205p12",
-          "published_at": "Sat, 05 Dec 2026 12:35:01 -0500",
-          "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
-          "standfirst": "Anthropic: Anthropic and OpenAI confirm their researchers found &ldquo;weaknesses in some of the cryptography that protects the internet&rdquo;, but the findings don't affect NIST PQC &mdash; In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses &hellip;",
-          "content": "Anthropic: Anthropic and OpenAI confirm their researchers found &ldquo;weaknesses in some of the cryptography that protects the internet&rdquo;, but the findings don't affect NIST PQC &mdash; In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses &hellip;",
-          "feed_position": 3,
-          "image_url": "http://www.techmeme.com/261205/i12.jpg"
-        }
-      ],
-      "featured_image": "https://www.engadget.com/img/gallery/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/l-intro-1796499255.jpg",
-      "popularity_score": 5015.682266111111
-    },
-    {
-      "id": "cluster_29",
+      "id": "cluster_42",
       "coverage": 3,
       "updated_at": "Sat, 05 Dec 2026 16:45:11 +0000",
       "title": "Jensen Huang does not recall",
@@ -90,7 +29,7 @@
           "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
           "standfirst": "Lawmakers release transcript of their questioning CEO on Nvidia’s business dealings and his affair with a woman suspected of being a Chinese spyNvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his company’s operations and his affair with a suspected spy from China, according to a transcript released late Friday.The committees said Huang said “I do not recall” 138 times and “I don’t know” 122 times during his testimony, according to a summary of the nearly 300-page transcript. Continue reading...",
           "content": "Lawmakers release transcript of their questioning CEO on Nvidia’s business dealings and his affair with a woman suspected of being a Chinese spyNvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his company’s operations and his affair with a suspected spy from China, according to a transcript released late Friday.The committees said Huang said “I do not recall” 138 times and “I don’t know” 122 times during his testimony, according to a summary of the nearly 300-page transcript. Continue reading...",
-          "feed_position": 4
+          "feed_position": 5
         },
         {
           "source": "Wired Tech",
@@ -99,7 +38,7 @@
           "title": "Jensen Huang’s Testimony Was an Embarrassment",
           "standfirst": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.",
           "content": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.",
-          "feed_position": 7,
+          "feed_position": 10,
           "image_url": "https://media.wired.com/photos/6b11ead77e9470a00ed37db4/master/pass/Backchannel-Jensen-Testifies-2307466435-Business.jpg"
         },
         {
@@ -109,15 +48,46 @@
           "title": "Uncrustables Is the Nvidia of Snacks",
           "standfirst": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.",
           "content": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.",
-          "feed_position": 8,
+          "feed_position": 11,
           "image_url": "https://media.wired.com/photos/6b12d4e46098fa78b7518756/master/pass/GettyImages-2307926243.jpg"
         }
       ],
       "featured_image": "https://media.wired.com/photos/6b11ead77e9470a00ed37db4/master/pass/Backchannel-Jensen-Testifies-2307466435-Business.jpg",
-      "popularity_score": 3012.057543888889
+      "popularity_score": 3001.5021558333333
     },
     {
-      "id": "cluster_19",
+      "id": "cluster_35",
+      "coverage": 2,
+      "updated_at": "Sat, 05 Dec 2026 20:22:40 +0000",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "neutral_headline": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "bullet_summary": [
+        "Reported by TechCrunch, The Verge"
+      ],
+      "items": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "published_at": "Sat, 05 Dec 2026 20:22:40 +0000",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "standfirst": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "feed_position": 0
+        },
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "published_at": "2026-12-05T14:49:32-05:00",
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "standfirst": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+          "content": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards. Their joint statement begins: In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknes … Read the full story at The Verge.",
+          "feed_position": 3
+        }
+      ],
+      "popularity_score": 2005.1268780555556
+    },
+    {
+      "id": "cluster_34",
       "coverage": 1,
       "updated_at": "Sat, 05 Dec 2026 20:24:32 +0000",
       "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -138,10 +108,10 @@
         }
       ],
       "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
-      "popularity_score": 361.7133772222222
+      "popularity_score": 351.15798916666665
     },
     {
-      "id": "cluster_45",
+      "id": "cluster_58",
       "coverage": 1,
       "updated_at": "Sat, 05 Dec 2026 12:00:40 +0000",
       "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
@@ -162,10 +132,10 @@
         }
       ],
       "featured_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
-      "popularity_score": 340.31559944444444
+      "popularity_score": 333
     },
     {
-      "id": "cluster_65",
+      "id": "cluster_73",
       "coverage": 1,
       "updated_at": "Fri, 04 Dec 2026 22:52:03 +0000",
       "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
@@ -189,7 +159,7 @@
       "popularity_score": 313
     },
     {
-      "id": "cluster_67",
+      "id": "cluster_75",
       "coverage": 1,
       "updated_at": "Fri, 04 Dec 2026 22:14:15 +0000",
       "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
@@ -213,7 +183,7 @@
       "popularity_score": 303
     },
     {
-      "id": "cluster_70",
+      "id": "cluster_78",
       "coverage": 1,
       "updated_at": "Fri, 04 Dec 2026 21:12:07 +0000",
       "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
@@ -237,7 +207,7 @@
       "popularity_score": 299
     },
     {
-      "id": "cluster_73",
+      "id": "cluster_81",
       "coverage": 1,
       "updated_at": "Fri, 04 Dec 2026 20:37:49 +0000",
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
@@ -262,7 +232,7 @@
       "popularity_score": 283
     },
     {
-      "id": "cluster_75",
+      "id": "cluster_83",
       "coverage": 1,
       "updated_at": "Fri, 04 Dec 2026 19:48:39 +0000",
       "title": "Ars Live: How to make sure AI benefits society",
@@ -286,7 +256,7 @@
       "popularity_score": 275
     },
     {
-      "id": "cluster_74",
+      "id": "cluster_82",
       "coverage": 1,
       "updated_at": "Fri, 04 Dec 2026 20:09:20 +0000",
       "title": "Chrome will stop trusting popular HTTPS certificates in March",
@@ -310,7 +280,7 @@
       "popularity_score": 273
     },
     {
-      "id": "cluster_77",
+      "id": "cluster_85",
       "coverage": 1,
       "updated_at": "Fri, 04 Dec 2026 19:39:23 +0000",
       "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
@@ -334,7 +304,7 @@
       "popularity_score": 253
     },
     {
-      "id": "cluster_79",
+      "id": "cluster_87",
       "coverage": 1,
       "updated_at": "Fri, 04 Dec 2026 18:27:06 +0000",
       "title": "The European Space Agency is seeking its own human spaceflight program",
@@ -358,7 +328,7 @@
       "popularity_score": 251
     },
     {
-      "id": "cluster_88",
+      "id": "cluster_96",
       "coverage": 1,
       "updated_at": "Fri, 04 Dec 2026 14:59:01 +0000",
       "title": "An unprecedented El Niño is making a bad climate situation worse",
@@ -382,7 +352,7 @@
       "popularity_score": 141
     },
     {
-      "id": "cluster_82",
+      "id": "cluster_90",
       "coverage": 1,
       "updated_at": "Fri, 04 Dec 2026 17:37:42 +0000",
       "title": "Robot dogs and drones win DARPA&#039;s disaster triage challenge",
@@ -406,7 +376,7 @@
       "popularity_score": 133
     },
     {
-      "id": "cluster_84",
+      "id": "cluster_92",
       "coverage": 1,
       "updated_at": "Fri, 04 Dec 2026 17:10:18 +0000",
       "title": "Research roundup: 6 cool science stories we almost missed",
@@ -430,7 +400,7 @@
       "popularity_score": 133
     },
     {
-      "id": "cluster_86",
+      "id": "cluster_94",
       "coverage": 1,
       "updated_at": "Fri, 04 Dec 2026 16:16:49 +0000",
       "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
@@ -454,7 +424,7 @@
       "popularity_score": 133
     },
     {
-      "id": "cluster_95",
+      "id": "cluster_103",
       "coverage": 1,
       "updated_at": "Fri, 04 Dec 2026 12:00:10 +0000",
       "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
