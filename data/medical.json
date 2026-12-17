@@ -1,17 +1,120 @@
 {
   "clinical": {
-    "updated_at": "2026-12-17T02:56:41.602Z",
+    "updated_at": "2026-12-17T09:12:29.248Z",
     "clusters": []
   },
   "professional": {
-    "updated_at": "2026-12-17T02:56:41.602Z",
+    "updated_at": "2026-12-17T09:12:29.248Z",
     "clusters": []
   },
   "patient_signals": {
-    "updated_at": "2026-12-17T02:56:42.781Z",
+    "updated_at": "2026-12-17T09:12:30.889Z",
     "clusters": [
       {
         "id": "cluster_0",
+        "coverage": 1,
+        "updated_at": "Thu, 17 Dec 2026 07:25:12 GMT",
+        "title": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
+        "neutral_headline": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
+        "bullet_summary": [
+          "Reported by BBC Health"
+        ],
+        "items": [
+          {
+            "source": "BBC Health",
+            "url": "https://www.bbc.co.uk/news/articles/c69w9zgpkq18o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Thu, 17 Dec 2026 07:25:12 GMT",
+            "title": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
+            "standfirst": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
+            "content": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
+            "feed_position": 13,
+            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fd6/live/68bcaff0-f8a3-11f1-bf9a-b5a2f62eb40e.jpg"
+          }
+        ],
+        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fd6/live/68bcaff0-f8a3-11f1-bf9a-b5a2f62eb40e.jpg"
+      },
+      {
+        "id": "cluster_1",
+        "coverage": 1,
+        "updated_at": "Thu, 17 Dec 2026 07:12:25 GMT",
+        "title": "2026 will be UK's hottest year on record",
+        "neutral_headline": "2026 will be UK's hottest year on record",
+        "bullet_summary": [
+          "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years",
+          "Reported by BBC Science"
+        ],
+        "items": [
+          {
+            "source": "BBC Science",
+            "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Thu, 17 Dec 2026 07:12:25 GMT",
+            "title": "2026 will be UK's hottest year on record",
+            "standfirst": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+            "content": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+            "feed_position": 0,
+            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e65/live/9e08bcf0-f987-11f1-857b-116d6e26972c.jpg"
+          },
+          {
+            "source": "BBC Science",
+            "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Thu, 17 Dec 2026 00:51:09 GMT",
+            "title": "UK to have warmest year ever in 2026, Met Office says",
+            "standfirst": "This year is expected to beat the record average annual temperature for the second year in a row.",
+            "content": "This year is expected to beat the record average annual temperature for the second year in a row.",
+            "feed_position": 1,
+            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6345/live/3c05d070-f9ef-11f1-857b-116d6e26972c.jpg"
+          }
+        ],
+        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e65/live/9e08bcf0-f987-11f1-857b-116d6e26972c.jpg"
+      },
+      {
+        "id": "cluster_2",
+        "coverage": 1,
+        "updated_at": "Thu, 17 Dec 2026 05:58:29 GMT",
+        "title": "'We're essentially still kids': The young Scots facing homelessness",
+        "neutral_headline": "'We're essentially still kids': The young Scots facing homelessness",
+        "bullet_summary": [
+          "Reported by BBC Health"
+        ],
+        "items": [
+          {
+            "source": "BBC Health",
+            "url": "https://www.bbc.co.uk/news/articles/cmzx9npn0l52o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Thu, 17 Dec 2026 05:58:29 GMT",
+            "title": "'We're essentially still kids': The young Scots facing homelessness",
+            "standfirst": "Youth homelessness in Scotland continues to rise. Two young people who experienced homelessness as teenagers shared how it affected their lives, relationships and futures.",
+            "content": "Youth homelessness in Scotland continues to rise. Two young people who experienced homelessness as teenagers shared how it affected their lives, relationships and futures.",
+            "feed_position": 14,
+            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018e/live/fd3f9610-ed77-11f1-85fa-2f5ea19ff05f.jpg"
+          }
+        ],
+        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018e/live/fd3f9610-ed77-11f1-85fa-2f5ea19ff05f.jpg"
+      },
+      {
+        "id": "cluster_3",
+        "coverage": 1,
+        "updated_at": "Thu, 17 Dec 2026 03:09:13 GMT",
+        "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+        "neutral_headline": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+        "bullet_summary": [
+          "Reported by BBC Health"
+        ],
+        "items": [
+          {
+            "source": "BBC Health",
+            "url": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Thu, 17 Dec 2026 03:09:13 GMT",
+            "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+            "standfirst": "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.",
+            "content": "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.",
+            "feed_position": 0,
+            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc34/live/cff97c50-f9ef-11f1-b288-a78119424d82.jpg"
+          }
+        ],
+        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc34/live/cff97c50-f9ef-11f1-b288-a78119424d82.jpg"
+      },
+      {
+        "id": "cluster_4",
         "coverage": 1,
         "updated_at": "Thu, 17 Dec 2026 01:20:21 GMT",
         "title": "'I panic at parties': How to cope with social anxiety at Christmas",
@@ -34,30 +137,7 @@
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0d9/live/94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg"
       },
       {
-        "id": "cluster_1",
-        "coverage": 1,
-        "updated_at": "Thu, 17 Dec 2026 00:51:09 GMT",
-        "title": "2026 will be warmest year ever for UK, Met Office says",
-        "neutral_headline": "2026 will be warmest year ever for UK, Met Office says",
-        "bullet_summary": [
-          "Reported by BBC Science"
-        ],
-        "items": [
-          {
-            "source": "BBC Science",
-            "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 17 Dec 2026 00:51:09 GMT",
-            "title": "2026 will be warmest year ever for UK, Met Office says",
-            "standfirst": "This year is expected to beat the record average annual temperature for the second year in a row.",
-            "content": "This year is expected to beat the record average annual temperature for the second year in a row.",
-            "feed_position": 0,
-            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddd2/live/bed283f0-f985-11f1-b462-6bbda1ac84cb.jpg"
-          }
-        ],
-        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddd2/live/bed283f0-f985-11f1-b462-6bbda1ac84cb.jpg"
-      },
-      {
-        "id": "cluster_2",
+        "id": "cluster_5",
         "coverage": 1,
         "updated_at": "Wed, 16 Dec 2026 23:30:57 GMT",
         "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
@@ -78,53 +158,7 @@
         ]
       },
       {
-        "id": "cluster_3",
-        "coverage": 1,
-        "updated_at": "Wed, 16 Dec 2026 23:02:07 GMT",
-        "title": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
-        "neutral_headline": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
-        "bullet_summary": [
-          "Reported by BBC Health"
-        ],
-        "items": [
-          {
-            "source": "BBC Health",
-            "url": "https://www.bbc.co.uk/news/articles/c69w9zgpkq18o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Wed, 16 Dec 2026 23:02:07 GMT",
-            "title": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
-            "standfirst": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
-            "content": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
-            "feed_position": 13,
-            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fd6/live/68bcaff0-f8a3-11f1-bf9a-b5a2f62eb40e.jpg"
-          }
-        ],
-        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fd6/live/68bcaff0-f8a3-11f1-bf9a-b5a2f62eb40e.jpg"
-      },
-      {
-        "id": "cluster_4",
-        "coverage": 1,
-        "updated_at": "Wed, 16 Dec 2026 22:49:31 GMT",
-        "title": "'We're essentially still kids': The young Scots facing homelessness",
-        "neutral_headline": "'We're essentially still kids': The young Scots facing homelessness",
-        "bullet_summary": [
-          "Reported by BBC Health"
-        ],
-        "items": [
-          {
-            "source": "BBC Health",
-            "url": "https://www.bbc.co.uk/news/articles/cmzx9npn0l52o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Wed, 16 Dec 2026 22:49:31 GMT",
-            "title": "'We're essentially still kids': The young Scots facing homelessness",
-            "standfirst": "Youth homelessness in Scotland continues to rise. Two young people who experienced homelessness as teenagers shared how it affected their lives, relationships and futures.",
-            "content": "Youth homelessness in Scotland continues to rise. Two young people who experienced homelessness as teenagers shared how it affected their lives, relationships and futures.",
-            "feed_position": 14,
-            "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018e/live/fd3f9610-ed77-11f1-85fa-2f5ea19ff05f.jpg"
-          }
-        ],
-        "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018e/live/fd3f9610-ed77-11f1-85fa-2f5ea19ff05f.jpg"
-      },
-      {
-        "id": "cluster_5",
+        "id": "cluster_6",
         "coverage": 1,
         "updated_at": "Wed, 16 Dec 2026 17:22:41 GMT",
         "title": "Calls for public inquiry over new maternity hospital delays",
@@ -147,7 +181,7 @@
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ab3/live/1ba13520-4b97-11f0-8efc-193ffd471116.jpg"
       },
       {
-        "id": "cluster_6",
+        "id": "cluster_7",
         "coverage": 1,
         "updated_at": "Wed, 16 Dec 2026 16:45:38 GMT",
         "title": "Charting a comeback for one of Scotland's rarest birds",
@@ -163,14 +197,14 @@
             "title": "Charting a comeback for one of Scotland's rarest birds",
             "standfirst": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
             "content": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
-            "feed_position": 1,
+            "feed_position": 2,
             "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg"
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg"
       },
       {
-        "id": "cluster_7",
+        "id": "cluster_8",
         "coverage": 1,
         "updated_at": "Wed, 16 Dec 2026 16:10:04 GMT",
         "title": "Galaxy discovery casts light on how stars form",
@@ -193,7 +227,7 @@
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d948/live/5f4d0f40-f958-11f1-b36e-f5b06db2f034.jpg"
       },
       {
-        "id": "cluster_8",
+        "id": "cluster_9",
         "coverage": 1,
         "updated_at": "Wed, 16 Dec 2026 15:10:02 GMT",
         "title": "Welsh health board criticised over ‘serious failings’ that contributed to two deaths",
@@ -214,7 +248,7 @@
         ]
       },
       {
-        "id": "cluster_9",
+        "id": "cluster_10",
         "coverage": 1,
         "updated_at": "Wed, 16 Dec 2026 13:41:12 GMT",
         "title": "Pregnancy sickness campaigners call for more support",
@@ -237,7 +271,7 @@
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e1a/live/bf7b9d60-f952-11f1-8195-9b194497d3ab.jpg"
       },
       {
-        "id": "cluster_10",
+        "id": "cluster_11",
         "coverage": 1,
         "updated_at": "Wed, 16 Dec 2026 12:07:00 GMT",
         "title": "Woman's Hour",
@@ -260,7 +294,7 @@
         "featured_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pf0cq3.jpg"
       },
       {
-        "id": "cluster_11",
+        "id": "cluster_12",
         "coverage": 1,
         "updated_at": "Wed, 16 Dec 2026 10:54:52 GMT",
         "title": "Birmingham named as UK's 'most generous' city",
@@ -283,7 +317,7 @@
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ff6/live/2700d700-f937-11f1-a6e4-e9bb739c70df.jpg"
       },
       {
-        "id": "cluster_12",
+        "id": "cluster_13",
         "coverage": 1,
         "updated_at": "Wed, 16 Dec 2026 09:00:33 GMT",
         "title": "This Is What Happens When Women Read by Julianna Glasse review – the evangelical who swapped the Bible for De Beauvoir",
@@ -305,7 +339,7 @@
         ]
       },
       {
-        "id": "cluster_13",
+        "id": "cluster_14",
         "coverage": 1,
         "updated_at": "Wed, 16 Dec 2026 06:21:05 GMT",
         "title": "'Deepfake' among 100 new AI terms developed for BSL users",
@@ -321,14 +355,14 @@
             "title": "'Deepfake' among 100 new AI terms developed for BSL users",
             "standfirst": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
             "content": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-            "feed_position": 2,
+            "feed_position": 3,
             "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg"
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg"
       },
       {
-        "id": "cluster_14",
+        "id": "cluster_15",
         "coverage": 1,
         "updated_at": "Wed, 16 Dec 2026 06:14:06 GMT",
         "title": "Woman fears contraceptive jab she had for 20 years could have caused her brain tumours",
@@ -351,7 +385,7 @@
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6878ae70-f869-11f1-9530-a1ac7bb3bb16.jpg"
       },
       {
-        "id": "cluster_15",
+        "id": "cluster_16",
         "coverage": 1,
         "updated_at": "Wed, 16 Dec 2026 05:56:05 GMT",
         "title": "'Your body's saying no': How weight-loss jabs are changing Christmas",
@@ -367,14 +401,14 @@
             "title": "'Your body's saying no': How weight-loss jabs are changing Christmas",
             "standfirst": "Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.",
             "content": "Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.",
-            "feed_position": 0,
+            "feed_position": 1,
             "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a243/live/5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg"
           }
         ],
         "featured_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a243/live/5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg"
       },
       {
-        "id": "cluster_16",
+        "id": "cluster_17",
         "coverage": 1,
         "updated_at": "Wed, 16 Dec 2026 05:00:29 GMT",
         "title": "Warning about men’s fertility found in zebrafish study, say scientists",
@@ -395,7 +429,7 @@
         ]
       },
       {
-        "id": "cluster_17",
+        "id": "cluster_18",
         "coverage": 1,
         "updated_at": "Tue, 15 Dec 2026 23:03:14 GMT",
         "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
@@ -416,7 +450,7 @@
         ]
       },
       {
-        "id": "cluster_18",
+        "id": "cluster_19",
         "coverage": 1,
         "updated_at": "Tue, 15 Dec 2026 19:24:45 GMT",
         "title": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
@@ -435,32 +469,11 @@
             "feed_position": 5
           }
         ]
-      },
-      {
-        "id": "cluster_19",
-        "coverage": 1,
-        "updated_at": "Tue, 15 Dec 2026 18:32:40 GMT",
-        "title": "The Guardian view on the care commission: time to reckon with a ‘broken inheritance’ | Editorial",
-        "neutral_headline": "The Guardian view on the care commission: time to reckon with...",
-        "bullet_summary": [
-          "Reported by Guardian Health"
-        ],
-        "items": [
-          {
-            "source": "Guardian Health",
-            "url": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-the-care-commission-time-to-reckon-with-a-broken-inheritance",
-            "published_at": "Tue, 15 Dec 2026 18:32:40 GMT",
-            "title": "The Guardian view on the care commission: time to reckon with a ‘broken inheritance’ | Editorial",
-            "standfirst": "Louise Casey makes a convincing case for social care reform as a process involving the NHS and benefits as wellAs is the custom with policy reviews, Louise Casey has split her social care commission into two stages. An initial paper devoted to analysis of the problem, published on Tuesday, prepares the ground for recommendations in a second report next summer. While some of the contents of part one will be familiar to anyone who has followed earlier attempts at reform, the argument it makes for linking social care to disability benefit changes marks a departure.The report makes a convincing case that the patchwork of care, support and cash payments that are provided by a combination of the NHS, local councils and social security should be regarded in the round. Together, these elements make up the “broken inheritance” of a welfare state that was not designed to meet the care needs of so many people. So disjointed are these arrangements that Lady Casey believes they should not be regarded as a system at all.Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here. Continue reading...",
-            "content": "Louise Casey makes a convincing case for social care reform as a process involving the NHS and benefits as wellAs is the custom with policy reviews, Louise Casey has split her social care commission into two stages. An initial paper devoted to analysis of the problem, published on Tuesday, prepares the ground for recommendations in a second report next summer. While some of the contents of part one will be familiar to anyone who has followed earlier attempts at reform, the argument it makes for linking social care to disability benefit changes marks a departure.The report makes a convincing case that the patchwork of care, support and cash payments that are provided by a combination of the NHS, local councils and social security should be regarded in the round. Together, these elements make up the “broken inheritance” of a welfare state that was not designed to meet the care needs of so many people. So disjointed are these arrangements that Lady Casey believes they should not be regarded as a system at all.Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here. Continue reading...",
-            "feed_position": 6
-          }
-        ]
       }
     ]
   },
   "month_in_research": {
-    "updated_at": "2026-12-17T02:56:42.781Z",
+    "updated_at": "2026-12-17T09:12:30.889Z",
     "clusters": []
   }
 }
